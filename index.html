@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoWaste Solutions</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #f5f7f6;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+      }
+
+      /* Navbar */
+
+      nav {
+        background: #1e3d3a;
+        color: white;
+        padding: 15px 0;
+      }
+
+      nav .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      /* Hero */
+
+      .hero {
+        background: url("https://images.unsplash.com/photo-1509395176047-4a66953fd231")
+          center/cover no-repeat;
+        height: 500px;
+        display: flex;
+        align-items: center;
+        color: white;
+      }
+
+      .hero-content {
+        background: rgba(0, 0, 0, 0.6);
+        padding: 40px;
+        max-width: 600px;
+      }
+
+      .hero h1 {
+        font-size: 40px;
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        background: #2ecc71;
+        padding: 12px 20px;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+      }
+
+      /* Services */
+
+      .services {
+        padding: 60px 0;
+        text-align: center;
+      }
+
+      .services h2 {
+        margin-bottom: 40px;
+      }
+
+      .service-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 25px;
+      }
+
+      .service-card {
+        background: white;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      .service-card h3 {
+        margin-bottom: 10px;
+        color: #1e3d3a;
+      }
+
+      /* About */
+
+      .about {
+        background: #ffffff;
+        padding: 60px 0;
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .about img {
+        width: 100%;
+        border-radius: 8px;
+      }
+
+      /* Process */
+
+      .process {
+        padding: 60px 0;
+        text-align: center;
+      }
+
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin-top: 30px;
+      }
+
+      .step {
+        background: #e8f5e9;
+        padding: 20px;
+        border-radius: 6px;
+      }
+
+      /* Contact */
+
+      .contact {
+        background: #1e3d3a;
+        color: white;
+        padding: 60px 0;
+      }
+
+      .contact form {
+        max-width: 600px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .contact input,
+      .contact textarea {
+        margin-bottom: 15px;
+        padding: 12px;
+        border: none;
+        border-radius: 5px;
+      }
+
+      .contact button {
+        background: #2ecc71;
+        padding: 12px;
+        border: none;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      /* Footer */
+
+      footer {
+        background: #111;
+        color: #ccc;
+        text-align: center;
+        padding: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero h1 {
+          font-size: 30px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+
+    <nav>
+      <div class="container">
+        <h2>EcoWaste</h2>
+
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Services</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero -->
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Commercial Waste Management & Recycling</h1>
+
+          <p>
+            Helping businesses manage waste responsibly with sustainable
+            recycling solutions.
+          </p>
+
+          <a class="btn" href="#">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+
+    <section class="services">
+      <div class="container">
+        <h2>Our Services</h2>
+
+        <div class="service-grid">
+          <div class="service-card">
+            <h3>Commercial Waste Collection</h3>
+            <p>
+              Reliable scheduled waste collection services for businesses of all
+              sizes.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Recycling Solutions</h3>
+            <p>
+              Environmentally responsible recycling for paper, plastic, metal
+              and more.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Secure Document Destruction</h3>
+            <p>Confidential document shredding and secure disposal services.</p>
+          </div>
+
+          <div class="service-card">
+            <h3>Waste Audits</h3>
+            <p>
+              Identify opportunities to reduce waste and improve sustainability.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section class="about">
+      <div class="container">
+        <div class="about-grid">
+          <div>
+            <h2>About Our Company</h2>
+
+            <p>
+              We are a trusted commercial waste management and recycling company
+              helping businesses reduce environmental impact through efficient
+              waste collection, sorting, and recycling services.
+            </p>
+
+            <p>
+              Our mission is to promote sustainability while delivering reliable
+              waste solutions to offices, retail stores, restaurants, and
+              industrial clients.
+            </p>
+          </div>
+
+          <img
+            src="https://images.unsplash.com/photo-1620733723572-11c53f73a416"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+
+    <section class="process">
+      <div class="container">
+        <h2>How Our Process Works</h2>
+
+        <div class="steps">
+          <div class="step">
+            <h3>1. Request Service</h3>
+            <p>Contact us and tell us about your waste management needs.</p>
+          </div>
+
+          <div class="step">
+            <h3>2. Waste Collection</h3>
+            <p>
+              Our team collects waste from your location on a scheduled basis.
+            </p>
+          </div>
+
+          <div class="step">
+            <h3>3. Sorting & Recycling</h3>
+            <p>Waste is sorted and recyclable materials are processed.</p>
+          </div>
+
+          <div class="step">
+            <h3>4. Sustainable Disposal</h3>
+            <p>
+              Remaining waste is disposed responsibly according to regulations.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section class="contact">
+      <div class="container">
+        <h2 style="text-align: center; margin-bottom: 30px">Contact Us</h2>
+
+        <form>
+          <input type="text" placeholder="Your Name" />
+
+          <input type="email" placeholder="Email" />
+
+          <input type="text" placeholder="Company Name" />
+
+          <textarea rows="5" placeholder="Your Message"></textarea>
+
+          <button>Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+      <p>© 2026 EcoWaste Solutions | Commercial Waste Management</p>
+    </footer>
+
+    <!-- Start of HubSpot Embed Code -->
+    <script
+      type="text/javascript"
+      id="hs-script-loader"
+      async
+      defer
+      src="//js-na2.hs-scripts.com/245705364.js"
+    ></script>
+    <!-- End of HubSpot Embed Code -->
+  </body>
+</html>
